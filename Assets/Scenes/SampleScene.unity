@@ -583,6 +583,134 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6485877311583126440, guid: 3c52f5ed9b2094abeb34f5a0d6da0250, type: 3}
   m_PrefabInstance: {fileID: 73723717}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &596777722
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 596777728}
+  - component: {fileID: 596777727}
+  - component: {fileID: 596777726}
+  - component: {fileID: 596777725}
+  - component: {fileID: 596777724}
+  - component: {fileID: 596777723}
+  m_Layer: 0
+  m_Name: ThesisExperimentRig
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &596777723
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 596777722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d25d2456d7465c349a0b9325c01b3ff4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ThesisExperiment.Telemetry.QuestBenchmarkRunner
+  harnessController: {fileID: 596777725}
+  runOnStart: 0
+  warmupSeconds: 5
+  transitionCount: 6
+  dwellBetweenTransitionsSeconds: 6
+  benchmarkStartButton: {fileID: 0}
+--- !u!114 &596777724
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 596777722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 304ac6663f53f7547baee9aa606d69f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ThesisExperiment.Telemetry.VrPerformanceTelemetryCollector
+  harnessController: {fileID: 596777725}
+  sampleIntervalSeconds: 0.25
+  targetRefreshRateHz: 72
+  experimentNotes: Meta Quest Standalone Run
+  enableHttpStreaming: 0
+  serverIngestUrl: http://192.168.1.100:5080/api/telemetry
+--- !u!114 &596777725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 596777722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ae91fe9eb254a24b90595a541a79c51, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ThesisExperiment.ExperimentHarnessController
+  activeVariant: 0
+  allowKeyboardSpaceInEditor: 1
+  transitionContext:
+    guncelDonemUcak: {fileID: 1237951736}
+    gecmisDonemUcak: {fileID: 937918091}
+    gunesGuncel: {fileID: 1815318735}
+    gunesGecmis: {fileID: 1563594157}
+    skyboxGuncel: {fileID: 2100000, guid: 85483e6de39a80644b14ea02c135138c, type: 2}
+    skyboxGecmis: {fileID: 2100000, guid: 9cecbbc30824da343a76388e550ea9f3, type: 2}
+    glitchSesi: {fileID: 0}
+    gecisEfekti: {fileID: 1369896220}
+    siyahEkranGecisi: {fileID: 1081991669}
+  zamanTusu: {fileID: 187161793506945269, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+  baselineStrategyComponent: {fileID: 596777727}
+  claudeStrategyComponent: {fileID: 0}
+  antigravityStrategyComponent: {fileID: 596777726}
+--- !u!114 &596777726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 596777722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b69d597ad1771024cb25b3c322621dcb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ThesisExperiment.AntigravityTimeTransitionStrategy
+  eraConfigurations: []
+  defaultFadeDurationSeconds: 0.4
+  defaultHoldSeconds: 0.2
+  updateDynamicGiOnSkyboxSwap: 1
+--- !u!114 &596777727
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 596777722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13a93991ce7297c44bf4c7b9041d1017, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ThesisExperiment.BaselineTimeTransitionStrategy
+--- !u!4 &596777728
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 596777722}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &610590590
 GameObject:
   m_ObjectHideFlags: 0
@@ -6729,7 +6857,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1468554795}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f984d9235c05e9f428b2799e445d7179, type: 3}
   m_Name: 
@@ -6783,7 +6911,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1472857738}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f984d9235c05e9f428b2799e445d7179, type: 3}
   m_Name: 
@@ -7822,3 +7950,4 @@ SceneRoots:
   - {fileID: 510866107}
   - {fileID: 65960647}
   - {fileID: 51009472}
+  - {fileID: 596777728}
